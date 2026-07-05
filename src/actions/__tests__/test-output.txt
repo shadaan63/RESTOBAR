@@ -1,0 +1,43 @@
+
+ RUN  v4.1.9 c:/projects/resto-manag-sys/system 1.01/src/actions/__tests__
+
+ ❯ update-order-status.test.ts (0 test)
+ ❯ process-payment.test.ts (0 test)
+ ❯ manage-tables.test.ts (0 test)
+ ❯ create-session.test.ts (0 test)
+ ❯ place-order.test.ts (0 test)
+ ❯ submit-review.test.ts (0 test)
+ ❯ integration/order-to-payment-flow.test.ts (0 test)
+ ❯ login.test.ts (0 test)
+ ❯ manage-settings.test.ts (0 test)
+ ❯ request-bill.test.ts (0 test)
+ ❯ manage-reservations.test.ts (0 test)
+ ❯ manage-categories.test.ts (0 test)
+ ❯ logout.test.ts (0 test)
+ ❯ manage-menu.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 14 ⎯⎯⎯⎯⎯⎯
+
+ FAIL  create-session.test.ts [ create-session.test.ts ]
+ FAIL  login.test.ts [ login.test.ts ]
+ FAIL  logout.test.ts [ logout.test.ts ]
+ FAIL  manage-categories.test.ts [ manage-categories.test.ts ]
+ FAIL  manage-menu.test.ts [ manage-menu.test.ts ]
+ FAIL  manage-reservations.test.ts [ manage-reservations.test.ts ]
+ FAIL  manage-settings.test.ts [ manage-settings.test.ts ]
+ FAIL  manage-tables.test.ts [ manage-tables.test.ts ]
+ FAIL  place-order.test.ts [ place-order.test.ts ]
+ FAIL  process-payment.test.ts [ process-payment.test.ts ]
+ FAIL  request-bill.test.ts [ request-bill.test.ts ]
+ FAIL  submit-review.test.ts [ submit-review.test.ts ]
+ FAIL  update-order-status.test.ts [ update-order-status.test.ts ]
+ FAIL  integration/order-to-payment-flow.test.ts [ integration/order-to-payment-flow.test.ts ]
+Error: Cannot find module '/@id/c:/projects/resto-manag-sys/system 1.01/src/actions/__tests__/src/__tests__/setup.ts'
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+
+ Test Files  14 failed (14)
+      Tests  no tests
+   Start at  06:43:06
+   Duration  3.95s (transform 0ms, setup 0ms, import 0ms, tests 0ms, environment 47.71s)
+
